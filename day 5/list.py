@@ -139,4 +139,23 @@ print(fruits)       # ['orange', 'mango']
 
 
 #Removing items using Del
+# syntax
+#The del keyword removes the specified index and it can also be used to delete items within index range. It can also delete the list completely
+lst = ['item1', 'item2']
+del lst[index] # only a single item
+del lst        # to delete the list completely
+
+fruits = ['banana', 'orange', 'mango', 'lemon', 'kiwi', 'lime']
+del fruits[0]
+print(fruits)       # ['orange', 'mango', 'lemon', 'kiwi', 'lime']
+del fruits[1]
+print(fruits)       # ['orange', 'lemon', 'kiwi', 'lime']
+del fruits[1:3]     # this deletes items between given indexes, so it does not delete the item with index 3!
+print(fruits)       # ['orange', 'lime']
+del fruits
+print(fruits)       # This should give: NameError: name 'fruits' is not defined
+
+
+
+
 
