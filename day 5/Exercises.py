@@ -95,18 +95,39 @@ else:
 print(it_companies)
 
 #23
-it_companies.pop()
-print(it_companies)
+#it_companies.pop()
+#print(it_companies)
 
 #24
-it_companies.clear()
-print(it_companies)
+#it_companies.clear()
+#print(it_companies)
 
 
 #25
 #it_companies = ["Facebook", "Google", "Microsoft", "Apple", "IBM", "Oracle", "Amazon"]
 #it_companies.pop()
 #print(it_companies)
+
+
+#26
+front_end = ['HTML', 'CSS', 'JS', 'React', 'Redux']
+back_end = ['Node','Express', 'MongoDB']
+
+full_stack = front_end + back_end
+print(full_stack)
+
+
+#27
+idx = full_stack.index('Redux')
+full_stack.insert(idx + 1, 'python')
+full_stack.insert(idx + 2, 'SQL')
+
+print(full_stack)
+
+
+
+
+#EXERCISE LEVEL 2
 
 
 
